@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Raihan Ahmad Farraszaki — Web Developer &amp; UI Designer</title>
+  <meta name="description" content="Curriculum Vitae of Raihan Ahmad Farraszaki, Informatics Engineering student at ITS focused on frontend architecture, backend systems, and UI design.">
+  <meta name="author" content="Raihan Ahmad Farraszaki">
+  <meta name="theme-color" content="#f5f3ec">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Raihan Ahmad Farraszaki — Web Developer &amp; UI Designer">
+  <meta property="og:description" content="Web developer and UI designer studying Informatics Engineering at ITS Surabaya. Experience across Next.js, React.js, Laravel, PHP, MySQL, and Figma.">
+  <meta property="og:locale" content="en_US">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Raihan Ahmad Farraszaki — Web Developer &amp; UI Designer">
+  <meta name="twitter:description" content="Informatics Engineering student at ITS focused on frontend, backend, and user-friendly web applications.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,500..800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;1,8..60,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <header class="site-header" data-no-print>
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="container site-header__inner">
+      <a class="wordmark" href="#hero" aria-label="Raihan Ahmad Farraszaki, back to top">Raihan Ahmad Farraszaki</a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        data-nav-toggle
+        aria-expanded="false"
+        aria-controls="primary-nav"
+      >
+        <svg class="nav-toggle__icon" width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+          <path d="M2 4.5H16M2 9H16M2 13.5H16" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" />
+        </svg>
+        <span>Menu</span>
+      </button>
+
+      <nav id="primary-nav" class="site-nav" aria-label="Primary navigation">
+        <ul class="site-nav__list">
+          <li><a href="#profile">Objective</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="hero" class="hero" aria-labelledby="hero-title">
+      <div class="container hero__inner">
+        <div class="hero__corridor">
+          <h1 id="hero-title">Raihan Ahmad Farraszaki</h1>
+          <p class="lead">Web developer and UI designer studying Informatics Engineering at ITS Surabaya.</p>
+          <div class="hero__actions" data-no-print>
+            <a class="btn btn--primary" href="mailto:ra.farraszaki@gmail.com">Email Raihan</a>
+            <button
+              type="button"
+              class="btn btn--secondary"
+              data-copy-email
+              data-email="ra.farraszaki@gmail.com"
+            >
+              Copy email
+            </button>
+            <button type="button" class="btn btn--secondary" data-print-cv>Print CV</button>
+            <span class="copy-status" data-copy-status aria-live="polite"></span>
+          </div>
+        </div>
+
+        <dl class="hero__facts" aria-label="Identity and contact summary">
+          <div>
+            <dt>Location</dt>
+            <dd>Sidoarjo / Surabaya, Jawa Timur</dd>
+          </div>
+          <div>
+            <dt>Email</dt>
+            <dd><a href="mailto:ra.farraszaki@gmail.com">ra.farraszaki@gmail.com</a></dd>
+          </div>
+          <div>
+            <dt>Phone</dt>
+            <dd><a href="tel:+62895339350555">+62 895-3393-5055-5</a></dd>
+          </div>
+          <div>
+            <dt>Profiles</dt>
+            <dd class="hero__profiles">
+              <a href="https://github.com/reyyzz" target="_blank" rel="noopener noreferrer">GitHub</a>
+              <span aria-hidden="true">/</span>
+              <a href="https://www.linkedin.com/in/raihan-ahmad-farraszaki-85bb86371/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="profile" class="section section--well" aria-labelledby="profile-title">
+      <div class="container">
+        <div class="opens">
+          <h2 id="profile-title">Objective</h2>
+          <p class="standfirst">Informatics Engineering student at ITS with a Software Engineering vocational background, focused on frontend, backend, and scalable user-friendly web applications.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="section" aria-labelledby="experience-title">
+      <div class="container">
+        <div class="opens">
+          <div class="section-head">
+            <h2 id="experience-title">Experience</h2>
+            <div class="experience-controls" data-no-print>
+              <div class="filter-group" role="group" aria-label="Filter experience by role focus" data-filter-group>
+                <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All</button>
+                <button type="button" class="filter-btn" data-filter="frontend" aria-pressed="false">Frontend</button>
+                <button type="button" class="filter-btn" data-filter="fullstack" aria-pressed="false">Full-Stack</button>
+                <button type="button" class="filter-btn" data-filter="design" aria-pressed="false">UI Design</button>
+              </div>
+              <p class="experience__count" data-experience-count aria-live="polite">Showing 5 of 5 roles</p>
+            </div>
+          </div>
+
+          <div class="experience-list">
+            <article class="experience-row" data-experience-item data-categories="frontend">
+              <div class="experience-row__role">
+                <h3>Frontend Staff</h3>
+                <p class="experience-row__org">Petroleum Integrated Days (Petrolida)</p>
+              </div>
+              <div class="experience-row__body">
+                <p>Built reusable UI components, responsive pages, and performance-focused layouts across devices using React.js and Next.js.</p>
+                <ul class="inline-tags" aria-label="Technologies used">
+                  <li>React.js</li>
+                  <li>Next.js</li>
+                </ul>
+              </div>
+              <div class="experience-row__meta">
+                <p class="experience-row__date"><time datetime="2026-10">Oct 2026 – Present</time></p>
+                <p class="experience-row__place">Seasonal, Hybrid, Surabaya</p>
+              </div>
+            </article>
+
+            <article class="experience-row" data-experience-item data-categories="frontend">
+              <div class="experience-row__role">
+                <h3>Staff Web Development</h3>
+                <p class="experience-row__org">ITS Basketball League (IBL 2K26 ITS)</p>
+              </div>
+              <div class="experience-row__body">
+                <p>Built the official event website frontend, translating UI/UX designs into interactive Next.js and React.js interfaces.</p>
+                <ul class="inline-tags" aria-label="Technologies used">
+                  <li>Next.js</li>
+                  <li>React.js</li>
+                </ul>
+              </div>
+              <div class="experience-row__meta">
+                <p class="experience-row__date"><time datetime="2026-07">Jul 2026 – Present</time></p>
+                <p class="experience-row__place">Seasonal, Hybrid, Surabaya</p>
+              </div>
+            </article>
+
+            <article class="experience-row" data-experience-item data-categories="fullstack">
+              <div class="experience-row__role">
+                <h3>Staff Web Development</h3>
+                <p class="experience-row__org">INDOCOR ITS SC 2026</p>
+              </div>
+              <div class="experience-row__body">
+                <p>Built full-stack admin and super admin backend systems using PHP, Laravel, REST APIs, and MySQL integrated with a Next.js frontend.</p>
+                <ul class="inline-tags" aria-label="Technologies used">
+                  <li>PHP</li>
+                  <li>Laravel</li>
+                  <li>REST API</li>
+                  <li>MySQL</li>
+                  <li>Next.js</li>
+                </ul>
+              </div>
+              <div class="experience-row__meta">
+                <p class="experience-row__date"><time datetime="2026-02">Feb 2026 – Present</time></p>
+                <p class="experience-row__place">Seasonal, Hybrid, Surabaya</p>
+              </div>
+            </article>
+
+            <article class="experience-row" data-experience-item data-categories="frontend">
+              <div class="experience-row__role">
+                <h3>Frontend Developer</h3>
+                <p class="experience-row__org">Schematics ITS 2026</p>
+              </div>
+              <div class="experience-row__body">
+                <p>Built the annual Informatics Engineering event website frontend in the Next.js ecosystem with responsive components, API integration, and performance tuning.</p>
+                <ul class="inline-tags" aria-label="Technologies used">
+                  <li>Next.js</li>
+                  <li>React.js</li>
+                  <li>REST API</li>
+                </ul>
+              </div>
+              <div class="experience-row__meta">
+                <p class="experience-row__date"><time datetime="2026-05">May 2026 – Nov 2026</time></p>
+                <p class="experience-row__place">Seasonal, Hybrid, Surabaya</p>
+              </div>
+            </article>
+
+            <article class="experience-row" data-experience-item data-categories="design">
+              <div class="experience-row__role">
+                <h3>User Interface Designer (Intern)</h3>
+                <p class="experience-row__org">PT. Otak Kanan</p>
+              </div>
+              <div class="experience-row__body">
+                <p>Designed UI layouts and interactive prototypes in Figma while maintaining visual consistency across screen sizes.</p>
+                <ul class="inline-tags" aria-label="Technologies used">
+                  <li>Figma</li>
+                </ul>
+              </div>
+              <div class="experience-row__meta">
+                <p class="experience-row__date"><time datetime="2024-07">Jul 2024 – Sep 2024</time></p>
+                <p class="experience-row__place">Internship, Remote, Surabaya</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section section--ink" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="skills-title">Technical Skills</h2>
+          <p class="lead">Core stack across frontend interfaces, backend systems, and interface design.</p>
+        </div>
+
+        <dl class="skill-ledger">
+          <div class="skill-ledger__row">
+            <dt>Languages</dt>
+            <dd>
+              <ul class="skill-items">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>PHP</li>
+              </ul>
+            </dd>
+          </div>
+          <div class="skill-ledger__row">
+            <dt>Frameworks &amp; Libraries</dt>
+            <dd>
+              <ul class="skill-items">
+                <li>Next.js</li>
+                <li>React.js</li>
+                <li>Vue.js</li>
+                <li>Laravel</li>
+              </ul>
+            </dd>
+          </div>
+          <div class="skill-ledger__row">
+            <dt>Styling</dt>
+            <dd>
+              <ul class="skill-items">
+                <li>Tailwind CSS</li>
+              </ul>
+            </dd>
+          </div>
+          <div class="skill-ledger__row">
+            <dt>Database &amp; API</dt>
+            <dd>
+              <ul class="skill-items">
+                <li>MySQL</li>
+                <li>REST API</li>
+              </ul>
+            </dd>
+          </div>
+          <div class="skill-ledger__row">
+            <dt>Tools</dt>
+            <dd>
+              <ul class="skill-items">
+                <li>Git</li>
+                <li>GitHub</li>
+                <li>Figma</li>
+              </ul>
+            </dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="education" class="section" aria-labelledby="education-title">
+      <div class="container">
+        <div class="opens">
+          <h2 id="education-title">Education</h2>
+          <div class="edu-grid">
+            <article class="edu-item">
+              <h3>Sepuluh Nopember Institute of Technology (ITS)</h3>
+              <p class="edu-item__program">Informatics Engineering</p>
+              <p class="edu-item__period"><time datetime="2029-07">Expected July 2029</time></p>
+            </article>
+            <article class="edu-item">
+              <h3>Telkom Malang Vocational High School</h3>
+              <p class="edu-item__program">Software Engineering</p>
+              <p class="edu-item__period"><time datetime="2022-07">July 2022 – July 2025</time></p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="certifications" class="section section--well" aria-labelledby="certifications-title">
+      <div class="container">
+        <div class="opens cert-layout">
+          <div class="cert-layout__head">
+            <h2 id="certifications-title">Certifications &amp; Achievements</h2>
+            <p class="lead">Backend engineering competency credentials.</p>
+          </div>
+          <ul class="cert-list">
+            <li class="cert-row">
+              <h3>UKK 2025 — Backend Developer</h3>
+              <span class="tag">Very Competent</span>
+            </li>
+            <li class="cert-row">
+              <h3>DOT Certification — Backend Developer</h3>
+              <time class="cert-row__date" datetime="2025">2025</time>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="site-footer" aria-labelledby="footer-title">
+    <div class="container">
+      <div class="opens">
+        <h2 id="footer-title" class="footer-mast">Raihan Ahmad Farraszaki</h2>
+        <div class="footer-grid">
+          <div class="footer-col">
+            <h3 class="footer-col__title">Contact</h3>
+            <ul class="footer-col__list">
+              <li><a href="mailto:ra.farraszaki@gmail.com">ra.farraszaki@gmail.com</a></li>
+              <li><a href="tel:+62895339350555">+62 895-3393-5055-5</a></li>
+              <li>Sidoarjo / Surabaya, Jawa Timur</li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h3 class="footer-col__title">Profiles</h3>
+            <ul class="footer-col__list">
+              <li><a href="https://github.com/reyyzz" target="_blank" rel="noopener noreferrer">GitHub (@reyyzz)</a></li>
+              <li><a href="https://www.linkedin.com/in/raihan-ahmad-farraszaki-85bb86371/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            </ul>
+          </div>
+          <div class="footer-col" data-no-print>
+            <h3 class="footer-col__title">Sections</h3>
+            <ul class="footer-col__list">
+              <li><a href="#profile">Objective</a></li>
+              <li><a href="#experience">Experience</a></li>
+              <li><a href="#skills">Technical Skills</a></li>
+              <li><a href="#education">Education</a></li>
+              <li><a href="#certifications">Certifications</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-colophon">
+          <p>Web Curriculum Vitae of Raihan Ahmad Farraszaki.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
