@@ -20,8 +20,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,500..800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;1,8..60,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./styles.css">
-  <script src="./script.js" defer></script>
+  <link rel="stylesheet" href="./styles.css?v=3">
+  <script src="./script.js?v=3" defer></script>
 </head>
 <body>
   <header class="site-header" data-no-print>
@@ -57,39 +57,113 @@
   <main id="main">
     <section id="hero" class="hero" aria-labelledby="hero-title">
       <div class="container hero__inner">
-        <div class="hero__corridor">
-          <h1 id="hero-title">Raihan Ahmad Farraszaki</h1>
-          <p class="lead">Web developer and UI designer studying Informatics Engineering at ITS Surabaya.</p>
-          <div class="hero__actions" data-no-print>
-            <a class="btn btn--primary" href="mailto:ra.farraszaki@gmail.com">Email Raihan</a>
-            <button
-              type="button"
-              class="btn btn--secondary"
-              data-copy-email
-              data-email="ra.farraszaki@gmail.com"
-            >
-              Copy email
-            </button>
-            <button type="button" class="btn btn--secondary" data-print-cv>Print CV</button>
-            <span class="copy-status" data-copy-status aria-live="polite"></span>
+        <div class="hero__top">
+          <div class="hero__corridor">
+            <p class="status" data-no-print>
+              <span class="status__dot" aria-hidden="true"></span>
+              Building with Petrolida, IBL 2K26 and INDOCOR. Joining TEDxITS and Wiranala next
+            </p>
+            <h1 id="hero-title">Raihan Ahmad Farraszaki</h1>
+            <p class="lead">Web developer and UI designer studying Informatics Engineering at ITS Surabaya.</p>
+            <div class="hero__actions" data-no-print>
+              <a class="btn btn--primary" href="mailto:ra.farraszaki@gmail.com">Email Raihan</a>
+              <button
+                type="button"
+                class="btn btn--secondary"
+                data-copy-email
+                data-email="ra.farraszaki@gmail.com"
+              >
+                Copy email
+              </button>
+              <button type="button" class="btn btn--secondary" data-print-cv>Print CV</button>
+              <span class="copy-status" data-copy-status aria-live="polite"></span>
+            </div>
           </div>
+
+          <figure class="stage">
+            <div class="stage__disc" aria-hidden="true"></div>
+            <div class="stage__person">
+              <img
+                class="stage__photo"
+                src="./assets/raihan-cutout.webp"
+                width="900"
+                height="1088"
+                alt="Portrait of Raihan Ahmad Farraszaki wearing round glasses and a black collared shirt"
+                fetchpriority="high"
+                decoding="async"
+              >
+            </div>
+            <ul class="orbit" aria-hidden="true">
+              <li class="orbit__item" style="--a: 0.0deg">
+                <span class="orbit__chip" data-label="HTML"><img src="./assets/logos/html5.svg" alt="" width="24" height="24" loading="lazy" decoding="async"></span>
+              </li>
+              <li class="orbit__item" style="--a: 27.69deg">
+                <span class="orbit__chip" data-label="CSS"><img src="./assets/logos/css.svg" alt="" width="24" height="24" loading="lazy" decoding="async"></span>
+              </li>
+              <li class="orbit__item" style="--a: 55.38deg">
+                <span class="orbit__chip" data-label="JavaScript"><img src="./assets/logos/javascript.svg" alt="" width="24" height="24" loading="lazy" decoding="async"></span>
+              </li>
+              <li class="orbit__item" style="--a: 83.08deg">
+                <span class="orbit__chip" data-label="PHP"><img src="./assets/logos/php.svg" alt="" width="24" height="24" loading="lazy" decoding="async"></span>
+              </li>
+              <li class="orbit__item" style="--a: 110.77deg">
+                <span class="orbit__chip" data-label="MySQL"><img src="./assets/logos/mysql.svg" alt="" width="24" height="24" loading="lazy" decoding="async"></span>
+              </li>
+              <li class="orbit__item" style="--a: 138.46deg">
+                <span class="orbit__chip" data-label="Next.js"><img src="./assets/logos/nextjs.svg" alt="" width="24" height="24" loading="lazy" decoding="async"></span>
+              </li>
+              <li class="orbit__item" style="--a: 166.15deg">
+                <span class="orbit__chip" data-label="React.js"><img src="./assets/logos/react.svg" alt="" width="24" height="24" loading="lazy" decoding="async"></span>
+              </li>
+              <li class="orbit__item" style="--a: 193.85deg">
+                <span class="orbit__chip" data-label="Vue.js"><img src="./assets/logos/vue.svg" alt="" width="24" height="24" loading="lazy" decoding="async"></span>
+              </li>
+              <li class="orbit__item" style="--a: 221.54deg">
+                <span class="orbit__chip" data-label="Laravel"><img src="./assets/logos/laravel.svg" alt="" width="24" height="24" loading="lazy" decoding="async"></span>
+              </li>
+              <li class="orbit__item" style="--a: 249.23deg">
+                <span class="orbit__chip" data-label="Tailwind CSS"><img src="./assets/logos/tailwind.svg" alt="" width="24" height="24" loading="lazy" decoding="async"></span>
+              </li>
+              <li class="orbit__item" style="--a: 276.92deg">
+                <span class="orbit__chip" data-label="Git"><img src="./assets/logos/git.svg" alt="" width="24" height="24" loading="lazy" decoding="async"></span>
+              </li>
+              <li class="orbit__item" style="--a: 304.62deg">
+                <span class="orbit__chip" data-label="GitHub"><img src="./assets/logos/github.svg" alt="" width="24" height="24" loading="lazy" decoding="async"></span>
+              </li>
+              <li class="orbit__item" style="--a: 332.31deg">
+                <span class="orbit__chip" data-label="Figma"><img src="./assets/logos/figma.svg" alt="" width="24" height="24" loading="lazy" decoding="async"></span>
+              </li>
+            </ul>
+          </figure>
         </div>
 
         <dl class="hero__facts" aria-label="Identity and contact summary">
           <div>
-            <dt>Location</dt>
+            <dt>
+              <svg class="icon" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 14.5s5-4.2 5-8a5 5 0 0 0-10 0c0 3.8 5 8 5 8Z"/><circle cx="8" cy="6.5" r="1.8"/></svg>
+              Location
+            </dt>
             <dd>Sidoarjo / Surabaya, Jawa Timur</dd>
           </div>
           <div>
-            <dt>Email</dt>
+            <dt>
+              <svg class="icon" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="1.75" y="3.25" width="12.5" height="9.5"/><path d="m2 4 6 5 6-5"/></svg>
+              Email
+            </dt>
             <dd><a href="mailto:ra.farraszaki@gmail.com">ra.farraszaki@gmail.com</a></dd>
           </div>
           <div>
-            <dt>Phone</dt>
+            <dt>
+              <svg class="icon" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="4.25" y="1.75" width="7.5" height="12.5"/><path d="M7 12.25h2"/></svg>
+              Phone
+            </dt>
             <dd><a href="tel:+62895339350555">+62 895-3393-5055-5</a></dd>
           </div>
           <div>
-            <dt>Profiles</dt>
+            <dt>
+              <svg class="icon" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6.5 9.5a3 3 0 0 0 4.2 0l2-2a3 3 0 0 0-4.2-4.2l-.8.8"/><path d="M9.5 6.5a3 3 0 0 0-4.2 0l-2 2a3 3 0 0 0 4.2 4.2l.8-.8"/></svg>
+              Profiles
+            </dt>
             <dd class="hero__profiles">
               <a href="https://github.com/reyyzz" target="_blank" rel="noopener noreferrer">GitHub</a>
               <span aria-hidden="true">/</span>
@@ -97,6 +171,17 @@
             </dd>
           </div>
         </dl>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="At a glance" data-no-print>
+      <div class="container">
+        <ul class="stats__list">
+          <li><span class="stats__num">7</span><span class="stats__label">Roles across web and design</span></li>
+          <li><span class="stats__num">4</span><span class="stats__label">Event teams joined in 2026</span></li>
+          <li><span class="stats__num">14</span><span class="stats__label">Tools and technologies</span></li>
+          <li><span class="stats__num">2</span><span class="stats__label">Backend credentials</span></li>
+        </ul>
       </div>
     </section>
 
@@ -121,11 +206,51 @@
                 <button type="button" class="filter-btn" data-filter="fullstack" aria-pressed="false">Full-Stack</button>
                 <button type="button" class="filter-btn" data-filter="design" aria-pressed="false">UI Design</button>
               </div>
-              <p class="experience__count" data-experience-count aria-live="polite">Showing 5 of 5 roles</p>
+              <p class="experience__count" data-experience-count aria-live="polite">Showing 7 of 7 roles</p>
             </div>
           </div>
 
           <div class="experience-list">
+            <article class="experience-row" data-experience-item data-categories="frontend">
+              <div class="experience-row__role">
+                <h3>Frontend Web Development Expert Staff</h3>
+                <p class="experience-row__org">TEDxITS</p>
+              </div>
+              <div class="experience-row__body">
+                <p>Serve as frontend expert staff for the TEDxITS event website, turning UI/UX designs into responsive Next.js and React.js interfaces and keeping implementation quality consistent across the team.</p>
+                <ul class="inline-tags" aria-label="Technologies used">
+                  <li>Next.js</li>
+                  <li>React.js</li>
+                  <li>Tailwind CSS</li>
+                </ul>
+              </div>
+              <div class="experience-row__meta">
+                <p class="experience-row__date">Incoming</p>
+                <p class="experience-row__place">Seasonal, Surabaya</p>
+              </div>
+            </article>
+
+            <article class="experience-row" data-experience-item data-categories="frontend fullstack">
+              <div class="experience-row__role">
+                <h3>Staff Web Development</h3>
+                <p class="experience-row__org">Wiranala ITS, Electric Go-Kart Team (STP Otomotif ITS)</p>
+              </div>
+              <div class="experience-row__body">
+                <p>Build web features and interfaces for ITS's electric go-kart team, presenting its research, vehicles, and competition activity with Next.js and React.js frontends and Laravel, REST API, and MySQL backend integration.</p>
+                <ul class="inline-tags" aria-label="Technologies used">
+                  <li>Next.js</li>
+                  <li>React.js</li>
+                  <li>Laravel</li>
+                  <li>REST API</li>
+                  <li>MySQL</li>
+                </ul>
+              </div>
+              <div class="experience-row__meta">
+                <p class="experience-row__date">Incoming</p>
+                <p class="experience-row__place">Surabaya</p>
+              </div>
+            </article>
+
             <article class="experience-row" data-experience-item data-categories="frontend">
               <div class="experience-row__role">
                 <h3>Frontend Staff</h3>
